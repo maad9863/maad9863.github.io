@@ -141,13 +141,13 @@ button:focus-visible {
     inset: 0;
     border: 5px solid black;
     border-radius: 50%;
-    clip-path: inset(0 0 50% 0);
+    clip-path: inset(0 0 60% 0);
 }
 
 .arrow::after {
     content: "";
     position: absolute;
-    top: 44%;
+    top: 34%;
     right: -5px;
     width: 15px;
     height: 15px;
