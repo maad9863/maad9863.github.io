@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone Number Washing Machine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+
+        <h1>Phone Number Washing Machine</h1>
+
+        <p>Use the + and - buttons to choose a number.</p>
+        <p>Start a wash cycle to save each digit.</p>
+
+        <div class="washer">
+
+            <h2>Phone Washing Machine</h2>
+
+            <div class="screen" id="digit">0</div>
+
+            <div class="door">
+                <div class="arrows" id="arrows" aria-hidden="true">
+                    <div class="arrow"></div>
+                    <div class="arrow second-arrow"></div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button type="button" id="minus" aria-label="Decrease digit">-</button>
+                <button type="button" id="plus" aria-label="Increase digit">+</button>
+            </div>
+
+            <button type="button" id="start">Start Cycle</button>
+
+        </div>
+
+        <h2>Your Phone Number</h2>
+
+        <p id="phone-number">___-___-____</p>
+
+    </main>
+
+</body>
+
+</html>

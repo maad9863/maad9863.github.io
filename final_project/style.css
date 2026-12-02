@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #ADD8E6;
+    font-family: Arial, sans-serif;
+    color: black;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+p {
+    font-size: 16px;
+}
+
+.washer {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    height: 600px;
+    padding: 30px;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+.screen {
+    background: black;
+    color: white;
+    width: 100%;
+    height: 80px;
+    margin: 20px auto;
+    font-size: 40px;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.door {
+    width: 220px;
+    height: 220px;
+    border: 15px solid black;
+    border-radius: 50%;
+    margin: 30px auto;
+}
+
+.controls {
+    margin: 20px auto;
+}
+
+button {
+    background: none;
+    border: none;
+    color: black;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    text-decoration: underline;
+}
+
+button:focus-visible {
+    outline: 2px solid black;
+}
+
+#phone-number {
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .washer {
+        height: auto;
+        padding: 20px;
+    }
+
+    .door {
+        width: 180px;
+        height: 180px;
+        border-width: 12px;
+    }
+
+    .screen {
+        font-size: 32px;
+        height: 70px;
+    }
+
+    #phone-number {
+        font-size: 24px;
+    }
+
+}
