@@ -1,0 +1,76 @@
+body {
+    font-family: "IBM Plex Serif", serif;
+    margin: 16px;
+
+}
+
+h1, h2, h3 {
+    font-family: "IBM Plex Serif", serif;
+}
+
+h1 {
+    font-size: 39px;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+.home {
+    background-color: navy;
+    color: white; 
+}
+
+.home-sections {
+    display: flex;
+    gap: 30px;
+}
+.home-sections div {
+    width: 50%;
+}
+
+.mischief {
+    background-color: green;
+    color: black;
+}
+
+.rules {
+    background-color: orange;
+    color: black;
+}
+
+.tools {
+    background-color: pink;
+    color: white;
+}
+
+header {
+    text-align: center;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+a {
+    color: inherit;
+}
+
+ul {
+    list-style-type: disc;
+    padding-left: 25px;
+}
+
+@media (max-width: 600px) {
+    .home-sections {
+        flex-direction: column;
+    }
+    .home-sections div {
+        width: 100%;
+    }
+}
