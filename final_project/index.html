@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Phone Number Washing Machine</title>
     <link rel="stylesheet" href="style.css">
-    <script src="washingmachine.js" defer></script>
 </head>
 
 <body>
@@ -15,34 +14,130 @@
 
         <h1>Phone Number Washing Machine</h1>
 
-        <p>Use the + and - buttons to choose a number.</p>
-        <p>Start a wash cycle to save each digit.</p>
+        <p>Wash separately. Do not mix digits.</p>
 
         <div class="washer">
 
-            <h2>Phone Washing Machine</h2>
+            <div class="screen" id="digit" aria-live="polite">0</div>
 
-            <div class="screen" id="digit">0</div>
+            <div class="controls">
+
+                <section class="temperature">
+
+                    <h2>TEMPERATURE</h2>
+
+                    <button type="button" id="plus"
+                        aria-label="Hot: increase digit by one">
+                        Hot
+                    </button>
+
+                    <button type="button" id="minus"
+                        aria-label="Cold: decrease digit by one">
+                        Cold
+                    </button>
+
+                </section>
+
+                <section class="cycle-type">
+
+                    <h2>CYCLE TYPE</h2>
+
+                    <button type="button" id="heavy-duty"
+                        aria-label="Heavy Duty: increase digit by three">
+                        Heavy Duty
+                    </button>
+
+                    <button type="button" id="delicates"
+                        aria-label="Delicates: decrease digit by three">
+                        Delicates
+                    </button>
+
+                </section>
+
+            </div>
 
             <div class="door">
+
                 <div class="arrows" id="arrows" aria-hidden="true">
                     <div class="arrow"></div>
                     <div class="arrow second-arrow"></div>
                 </div>
+
             </div>
 
-            <div class="controls">
-                <button type="button" id="minus" aria-label="Decrease digit">-</button>
-                <button type="button" id="plus" aria-label="Increase digit">+</button>
+            <div class="indicator-lights">
+
+                <div class="indicator">
+                    <span class="light" id="detergent-light"
+                        role="img" aria-label="Detergent incomplete"></span>
+                    <span>Detergent</span>
+                </div>
+
+                <div class="indicator">
+                    <span class="light" id="wash-light"
+                        role="img" aria-label="Wash incomplete"></span>
+                    <span>Wash</span>
+                </div>
+
+                <div class="indicator">
+                    <span class="light" id="rinse-light"
+                        role="img" aria-label="Rinse incomplete"></span>
+                    <span>Rinse</span>
+                </div>
+
+                <div class="indicator">
+                    <span class="light" id="spin-light"
+                        role="img" aria-label="Spin incomplete"></span>
+                    <span>Spin</span>
+                </div>
+
+                <div class="indicator">
+                    <span class="light" id="drain-light"
+                        role="img" aria-label="Drain incomplete"></span>
+                    <span>Drain</span>
+                </div>
+
+                <div class="indicator">
+                    <span class="light" id="ready-light"
+                        role="img" aria-label="Not ready"></span>
+                    <span>Ready</span>
+                </div>
+
             </div>
 
-            <button type="button" id="start">Start Cycle</button>
+            <div class="wash-controls">
+
+                <button type="button" id="add-detergent">
+                    Add Detergent
+                </button>
+
+                <button type="button" id="start" disabled>
+                    Wash
+                </button>
+
+                <button type="button" id="rinse" disabled>
+                    Rinse
+                </button>
+
+                <button type="button" id="spin" disabled>
+                    Spin
+                </button>
+
+                <button type="button" id="drain" disabled>
+                    Drain
+                </button>
+
+                <button type="button" id="open-door" disabled>
+                    Open Door
+                </button>
+
+            </div>
 
         </div>
 
         <h2>Your Phone Number</h2>
 
-        <p id="phone-number">___-___-____</p>
+        <p id="phone-number" aria-live="polite">___-___-____</p>
 
     </main>
 
