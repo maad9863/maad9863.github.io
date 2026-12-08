@@ -137,7 +137,7 @@ document.getElementById("start").addEventListener("click", function() {
             changeLight("wash-light", "green");
             changeButton("rinse", "1");
             stage =2;
-        }, 2000);
+        }, 4000);
     }
 });
 
@@ -171,7 +171,7 @@ document.getElementById("spin").addEventListener("click", function() {
             changeLight("spin-light", "green");
             changeButton("drain", "1");
             stage = 4;
-        }, 1000);
+        }, 3000);
     }
 });
 
