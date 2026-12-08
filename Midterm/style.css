@@ -33,6 +33,21 @@ h3 {
     width: 50%;
 }
 
+.image-section img {
+    display:: flex;
+    gap: 30px;
+    align-items: center;
+
+.image-section img {
+    width: 40%;
+    height: auto;
+
+.image-section div {
+    width: 60%;
+}
+
+}
+
 .mischief {
     background-color: lightgreen;
     color: black;
