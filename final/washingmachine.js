@@ -98,7 +98,6 @@ changeButton("open-door", "0.45");
 
 function spinArrows() {
     rotation = rotation + 12;
-    arrow.style.transform = "rotate(" + rotation + "deg)";
     arrow.style.setProperty("transform", "rotate(" + rotation + "deg)");
 }
 
