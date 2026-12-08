@@ -25,29 +25,6 @@ h3 {
     color: white; 
 }
 
-.home-sections {
-    display: flex;
-    gap: 30px;
-}
-.home-sections div {
-    width: 50%;
-}
-
-.image-section img {
-    display:: flex;
-    gap: 30px;
-    align-items: center;
-
-.image-section img {
-    width: 40%;
-    height: auto;
-
-.image-section div {
-    width: 60%;
-}
-
-}
-
 .mischief {
     background-color: lightgreen;
     color: black;
@@ -56,11 +33,36 @@ h3 {
 .rules {
     background-color: orange;
     color: black;
+    
 }
 
 .tools {
     background-color: pink;
     color: black;
+}
+
+.home-sections {
+    display: flex;
+    gap: 30px;
+}
+
+.home-sections div {
+    width: 50%;
+}
+
+.image-section {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.image-section div {
+    width: 60%;
+}
+
+.image-section img {
+    width: 40%;
+    height: auto;
 }
 
 header {
